@@ -1,0 +1,21 @@
+# Pinned dependencies - tested with Python 3.13 on Linux x86_64
+# Author: Shanmuga Velan V (BITS ID: 2025EM1200120)
+
+# --- core ML / data ---
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.9.1
+lightgbm==4.7.0
+scipy==1.18.1
+joblib==1.6.0
+
+# --- serving ---
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+pydantic==2.14.4
+
+# --- data fetch, benchmarking, plots, tests ---
+requests==2.34.2
+httpx==0.29.0
+matplotlib==3.11.2
+pytest==9.2.0

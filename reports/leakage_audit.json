@@ -1,0 +1,51 @@
+{
+  "rows": {
+    "train": 170888,
+    "val": 56957,
+    "test": 56962
+  },
+  "fraud_count": {
+    "train": 360,
+    "val": 57,
+    "test": 75
+  },
+  "fraud_rate": {
+    "train": 0.002106642947427555,
+    "val": 0.0010007549554927402,
+    "test": 0.001316667251852112
+  },
+  "time_range_hours": {
+    "train": [
+      0.0,
+      33.44
+    ],
+    "val": [
+      33.44,
+      40.35
+    ],
+    "test": [
+      40.35,
+      48.0
+    ]
+  },
+  "checks": {
+    "train_strictly_before_val": true,
+    "val_strictly_before_test": true,
+    "duplicate_vectors_train_in_val": {
+      "rows": 561,
+      "of_which_fraud": 0
+    },
+    "duplicate_vectors_train_in_test": {
+      "rows": 648,
+      "of_which_fraud": 0
+    },
+    "raw_time_used_as_feature": false,
+    "preprocessing_fit_on": "train partition only (sklearn Pipeline.fit)",
+    "threshold_tuned_on": "validation partition only",
+    "test_used_for": "single final evaluation"
+  },
+  "cutoffs": {
+    "train_end_time": 120396.0,
+    "val_end_time": 145247.80000000002
+  }
+}

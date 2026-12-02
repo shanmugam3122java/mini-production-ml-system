@@ -1,0 +1,144 @@
+[
+  {
+    "case": "Valid transaction",
+    "status": 200,
+    "outcome": "scored by primary_lightgbm, p=5.00e-06",
+    "warnings": []
+  },
+  {
+    "case": "3 PCA features null",
+    "status": 200,
+    "outcome": "scored by primary_lightgbm, p=8.00e-06",
+    "warnings": [
+      "imputed_with_training_median: V1,V2,V3"
+    ]
+  },
+  {
+    "case": "15 PCA features omitted",
+    "status": 422,
+    "outcome": "invalid_payload",
+    "warnings": [
+      "Value error, 15 of 28 PCA features are missing (max allowed 14)"
+    ]
+  },
+  {
+    "case": "Amount missing",
+    "status": 422,
+    "outcome": "invalid_payload",
+    "warnings": [
+      "Field required"
+    ]
+  },
+  {
+    "case": "Amount negative",
+    "status": 422,
+    "outcome": "invalid_payload",
+    "warnings": [
+      "Input should be greater than or equal to 0"
+    ]
+  },
+  {
+    "case": "Amount extreme but plausible (2.5e5)",
+    "status": 200,
+    "outcome": "scored by primary_lightgbm, p=1.80e-05",
+    "warnings": [
+      "outside_training_range: Amount"
+    ]
+  },
+  {
+    "case": "Amount absurd (1e9)",
+    "status": 422,
+    "outcome": "invalid_payload",
+    "warnings": [
+      "Input should be less than or equal to 10000000"
+    ]
+  },
+  {
+    "case": "V14 far outside train range (-80)",
+    "status": 200,
+    "outcome": "scored by primary_lightgbm, p=7.79e-03",
+    "warnings": [
+      "outside_training_range: V14"
+    ]
+  },
+  {
+    "case": "V5 corrupted (5000)",
+    "status": 422,
+    "outcome": "invalid_payload",
+    "warnings": [
+      "Input should be less than or equal to 1000"
+    ]
+  },
+  {
+    "case": "Wrong type (Amount='abc')",
+    "status": 422,
+    "outcome": "invalid_payload",
+    "warnings": [
+      "Input should be a valid number, unable to parse string as a number"
+    ]
+  },
+  {
+    "case": "Unknown field ('amount')",
+    "status": 422,
+    "outcome": "invalid_payload",
+    "warnings": [
+      "Extra inputs are not permitted"
+    ]
+  },
+  {
+    "case": "Time far in future (10 days)",
+    "status": 200,
+    "outcome": "scored by primary_lightgbm, p=5.00e-06",
+    "warnings": []
+  },
+  {
+    "case": "NaN literal",
+    "status": 422,
+    "outcome": "invalid_payload",
+    "warnings": [
+      "Input should be a finite number"
+    ]
+  },
+  {
+    "case": "Non-JSON body",
+    "status": 422,
+    "outcome": "invalid_payload",
+    "warnings": [
+      "JSON decode error"
+    ]
+  },
+  {
+    "case": "Empty object",
+    "status": 422,
+    "outcome": "invalid_payload",
+    "warnings": [
+      "Field required"
+    ]
+  },
+  {
+    "case": "Batch of 1001",
+    "status": 422,
+    "outcome": "invalid_payload",
+    "warnings": [
+      "List should have at most 1000 items after validation, not 1001"
+    ]
+  },
+  {
+    "case": "Primary model raises at scoring time",
+    "status": 200,
+    "outcome": "scored by fallback_logreg",
+    "warnings": []
+  },
+  {
+    "case": "Primary + fallback models both fail",
+    "status": 200,
+    "outcome": "scored by fallback_rule, decision=APPROVE",
+    "warnings": []
+  },
+  {
+    "case": "No scorer initialised (artifacts missing)",
+    "status": 503,
+    "outcome": "model_unavailable",
+    "warnings": []
+  }
+]

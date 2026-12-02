@@ -1,0 +1,91 @@
+{
+  "environment": {
+    "python": "3.13.3",
+    "platform": "Linux-6.14.0-37-generic-x86_64-with-glibc2.41",
+    "cpu_count": 8,
+    "uvicorn_workers": 1,
+    "n_requests": 1000
+  },
+  "inprocess_single": {
+    "n": 1000,
+    "mean_ms": 0.865,
+    "p50_ms": 0.836,
+    "p95_ms": 1.095,
+    "p99_ms": 1.403,
+    "max_ms": 5.945
+  },
+  "inprocess_single_reference_pipeline": {
+    "n": 300,
+    "mean_ms": 8.7,
+    "p50_ms": 8.448,
+    "p95_ms": 10.715,
+    "p99_ms": 11.804,
+    "max_ms": 12.322
+  },
+  "api_sequential": {
+    "n": 1000,
+    "mean_ms": 5.258,
+    "p50_ms": 5.136,
+    "p95_ms": 6.484,
+    "p99_ms": 7.081,
+    "max_ms": 11.783
+  },
+  "api_concurrent": [
+    {
+      "n": 1000,
+      "mean_ms": 12.522,
+      "p50_ms": 12.323,
+      "p95_ms": 17.165,
+      "p99_ms": 19.282,
+      "max_ms": 20.679,
+      "workers": 4,
+      "requests_per_s": 314.2,
+      "error_rate": 0.0
+    },
+    {
+      "n": 1000,
+      "mean_ms": 45.177,
+      "p50_ms": 45.134,
+      "p95_ms": 60.941,
+      "p99_ms": 66.292,
+      "max_ms": 77.359,
+      "workers": 16,
+      "requests_per_s": 342.6,
+      "error_rate": 0.0
+    }
+  ],
+  "api_batch_100": {
+    "n": 100,
+    "mean_ms": 19.432,
+    "p50_ms": 19.228,
+    "p95_ms": 21.516,
+    "p99_ms": 22.36,
+    "max_ms": 22.762,
+    "batch_size": 100,
+    "transactions_per_s": 5146.2
+  },
+  "batch_cli_test_window": {
+    "rows": 56962,
+    "elapsed_s": 3.595,
+    "end_to_end_records_per_s": 15845.2,
+    "model_only_records_per_s": 102380.4
+  },
+  "server_metrics_snapshot": {
+    "uptime_s": 29.3,
+    "requests_total": 3131,
+    "status_counts": {
+      "http_200": 3131
+    },
+    "model_used_counts": {
+      "model_primary_lightgbm": 13030
+    },
+    "transactions_scored": 13030,
+    "transactions_flagged": 10,
+    "latency_ms": {
+      "p50": 8.413287498115096,
+      "p95": 40.71577210143003,
+      "p99": 45.44225166991964,
+      "window": 3130
+    }
+  }
+}

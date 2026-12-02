@@ -1,0 +1,899 @@
+{
+  "Control: other half of day 1 (no drift)": {
+    "n_rows": 72393,
+    "features": [
+      {
+        "feature": "Amount",
+        "psi": 0.001,
+        "ks_stat": 0.0447,
+        "ks_pvalue": 7.391700963856687e-126,
+        "status": "OK"
+      },
+      {
+        "feature": "hour_of_day",
+        "psi": 0.0006,
+        "ks_stat": 0.0064,
+        "ks_pvalue": 0.005088033815996655,
+        "status": "OK"
+      },
+      {
+        "feature": "V7",
+        "psi": 0.0005,
+        "ks_stat": 0.0074,
+        "ks_pvalue": 0.0006911915778533643,
+        "status": "OK"
+      },
+      {
+        "feature": "V9",
+        "psi": 0.0005,
+        "ks_stat": 0.0079,
+        "ks_pvalue": 0.00023090045747958826,
+        "status": "OK"
+      },
+      {
+        "feature": "V21",
+        "psi": 0.0005,
+        "ks_stat": 0.0078,
+        "ks_pvalue": 0.00029093510572161574,
+        "status": "OK"
+      },
+      {
+        "feature": "V11",
+        "psi": 0.0004,
+        "ks_stat": 0.0075,
+        "ks_pvalue": 0.0006009654484088711,
+        "status": "OK"
+      },
+      {
+        "feature": "V14",
+        "psi": 0.0004,
+        "ks_stat": 0.0069,
+        "ks_pvalue": 0.0018768958850878942,
+        "status": "OK"
+      },
+      {
+        "feature": "V3",
+        "psi": 0.0003,
+        "ks_stat": 0.0085,
+        "ks_pvalue": 6.052714097699753e-05,
+        "status": "OK"
+      },
+      {
+        "feature": "V13",
+        "psi": 0.0003,
+        "ks_stat": 0.0067,
+        "ks_pvalue": 0.0028492522864877402,
+        "status": "OK"
+      },
+      {
+        "feature": "V17",
+        "psi": 0.0003,
+        "ks_stat": 0.0076,
+        "ks_pvalue": 0.00048530990439117844,
+        "status": "OK"
+      },
+      {
+        "feature": "V18",
+        "psi": 0.0003,
+        "ks_stat": 0.0072,
+        "ks_pvalue": 0.0011982826334898454,
+        "status": "OK"
+      },
+      {
+        "feature": "V19",
+        "psi": 0.0003,
+        "ks_stat": 0.0065,
+        "ks_pvalue": 0.004090917212353559,
+        "status": "OK"
+      },
+      {
+        "feature": "V22",
+        "psi": 0.0003,
+        "ks_stat": 0.0084,
+        "ks_pvalue": 6.893734041939681e-05,
+        "status": "OK"
+      },
+      {
+        "feature": "V23",
+        "psi": 0.0003,
+        "ks_stat": 0.0083,
+        "ks_pvalue": 9.693968547910642e-05,
+        "status": "OK"
+      },
+      {
+        "feature": "V1",
+        "psi": 0.0002,
+        "ks_stat": 0.006,
+        "ks_pvalue": 0.011456008780381855,
+        "status": "OK"
+      },
+      {
+        "feature": "V2",
+        "psi": 0.0002,
+        "ks_stat": 0.0066,
+        "ks_pvalue": 0.003817923720986647,
+        "status": "OK"
+      },
+      {
+        "feature": "V5",
+        "psi": 0.0002,
+        "ks_stat": 0.0071,
+        "ks_pvalue": 0.0014500911660859908,
+        "status": "OK"
+      },
+      {
+        "feature": "V6",
+        "psi": 0.0002,
+        "ks_stat": 0.0079,
+        "ks_pvalue": 0.00022521836714648597,
+        "status": "OK"
+      },
+      {
+        "feature": "V8",
+        "psi": 0.0002,
+        "ks_stat": 0.0076,
+        "ks_pvalue": 0.0004360054950794666,
+        "status": "OK"
+      },
+      {
+        "feature": "V10",
+        "psi": 0.0002,
+        "ks_stat": 0.0071,
+        "ks_pvalue": 0.0014096120251020573,
+        "status": "OK"
+      },
+      {
+        "feature": "V12",
+        "psi": 0.0002,
+        "ks_stat": 0.0076,
+        "ks_pvalue": 0.00044314774009780603,
+        "status": "OK"
+      },
+      {
+        "feature": "V16",
+        "psi": 0.0002,
+        "ks_stat": 0.0073,
+        "ks_pvalue": 0.0008470484566408201,
+        "status": "OK"
+      },
+      {
+        "feature": "V20",
+        "psi": 0.0002,
+        "ks_stat": 0.0068,
+        "ks_pvalue": 0.0024459537256448804,
+        "status": "OK"
+      },
+      {
+        "feature": "V24",
+        "psi": 0.0002,
+        "ks_stat": 0.0089,
+        "ks_pvalue": 2.231292138515429e-05,
+        "status": "OK"
+      },
+      {
+        "feature": "V27",
+        "psi": 0.0002,
+        "ks_stat": 0.0079,
+        "ks_pvalue": 0.00022664354615469922,
+        "status": "OK"
+      },
+      {
+        "feature": "V4",
+        "psi": 0.0001,
+        "ks_stat": 0.0063,
+        "ks_pvalue": 0.00654286149249228,
+        "status": "OK"
+      },
+      {
+        "feature": "V15",
+        "psi": 0.0001,
+        "ks_stat": 0.0062,
+        "ks_pvalue": 0.00788272566017097,
+        "status": "OK"
+      },
+      {
+        "feature": "V25",
+        "psi": 0.0001,
+        "ks_stat": 0.0085,
+        "ks_pvalue": 6.097711957062411e-05,
+        "status": "OK"
+      },
+      {
+        "feature": "V26",
+        "psi": 0.0001,
+        "ks_stat": 0.0078,
+        "ks_pvalue": 0.00031671373193293244,
+        "status": "OK"
+      },
+      {
+        "feature": "V28",
+        "psi": 0.0001,
+        "ks_stat": 0.0075,
+        "ks_pvalue": 0.0006308205347473836,
+        "status": "OK"
+      }
+    ],
+    "n_alert": 0,
+    "n_warn": 0,
+    "score_psi": 0.0002,
+    "action": "NONE",
+    "retrain_recommended": false,
+    "alerted_features": []
+  },
+  "Natural: day 2 vs day 1 (full 24 h)": {
+    "n_rows": 140021,
+    "features": [
+      {
+        "feature": "V1",
+        "psi": 1.5648,
+        "ks_stat": 0.421,
+        "ks_pvalue": 0.0,
+        "status": "ALERT"
+      },
+      {
+        "feature": "V3",
+        "psi": 1.4262,
+        "ks_stat": 0.5191,
+        "ks_pvalue": 0.0,
+        "status": "ALERT"
+      },
+      {
+        "feature": "V28",
+        "psi": 1.0297,
+        "ks_stat": 0.3592,
+        "ks_pvalue": 0.0,
+        "status": "ALERT"
+      },
+      {
+        "feature": "V25",
+        "psi": 0.4358,
+        "ks_stat": 0.2946,
+        "ks_pvalue": 0.0,
+        "status": "ALERT"
+      },
+      {
+        "feature": "V15",
+        "psi": 0.4032,
+        "ks_stat": 0.2786,
+        "ks_pvalue": 0.0,
+        "status": "ALERT"
+      },
+      {
+        "feature": "V5",
+        "psi": 0.352,
+        "ks_stat": 0.2672,
+        "ks_pvalue": 0.0,
+        "status": "ALERT"
+      },
+      {
+        "feature": "V22",
+        "psi": 0.3428,
+        "ks_stat": 0.2206,
+        "ks_pvalue": 0.0,
+        "status": "ALERT"
+      },
+      {
+        "feature": "V11",
+        "psi": 0.3065,
+        "ks_stat": 0.1734,
+        "ks_pvalue": 0.0,
+        "status": "ALERT"
+      },
+      {
+        "feature": "V23",
+        "psi": 0.2244,
+        "ks_stat": 0.1801,
+        "ks_pvalue": 0.0,
+        "status": "WARN"
+      },
+      {
+        "feature": "V24",
+        "psi": 0.2144,
+        "ks_stat": 0.0917,
+        "ks_pvalue": 0.0,
+        "status": "WARN"
+      },
+      {
+        "feature": "V26",
+        "psi": 0.2042,
+        "ks_stat": 0.0743,
+        "ks_pvalue": 0.0,
+        "status": "WARN"
+      },
+      {
+        "feature": "V4",
+        "psi": 0.1943,
+        "ks_stat": 0.1739,
+        "ks_pvalue": 0.0,
+        "status": "WARN"
+      },
+      {
+        "feature": "V21",
+        "psi": 0.17,
+        "ks_stat": 0.1574,
+        "ks_pvalue": 0.0,
+        "status": "WARN"
+      },
+      {
+        "feature": "V7",
+        "psi": 0.1543,
+        "ks_stat": 0.1376,
+        "ks_pvalue": 0.0,
+        "status": "WARN"
+      },
+      {
+        "feature": "V8",
+        "psi": 0.1409,
+        "ks_stat": 0.1632,
+        "ks_pvalue": 0.0,
+        "status": "WARN"
+      },
+      {
+        "feature": "V20",
+        "psi": 0.0996,
+        "ks_stat": 0.1444,
+        "ks_pvalue": 0.0,
+        "status": "OK"
+      },
+      {
+        "feature": "V27",
+        "psi": 0.089,
+        "ks_stat": 0.0925,
+        "ks_pvalue": 0.0,
+        "status": "OK"
+      },
+      {
+        "feature": "V6",
+        "psi": 0.0839,
+        "ks_stat": 0.1153,
+        "ks_pvalue": 0.0,
+        "status": "OK"
+      },
+      {
+        "feature": "V14",
+        "psi": 0.0822,
+        "ks_stat": 0.084,
+        "ks_pvalue": 0.0,
+        "status": "OK"
+      },
+      {
+        "feature": "V10",
+        "psi": 0.0762,
+        "ks_stat": 0.0655,
+        "ks_pvalue": 0.0,
+        "status": "OK"
+      },
+      {
+        "feature": "V9",
+        "psi": 0.0633,
+        "ks_stat": 0.1118,
+        "ks_pvalue": 0.0,
+        "status": "OK"
+      },
+      {
+        "feature": "V18",
+        "psi": 0.0528,
+        "ks_stat": 0.1021,
+        "ks_pvalue": 0.0,
+        "status": "OK"
+      },
+      {
+        "feature": "V17",
+        "psi": 0.0415,
+        "ks_stat": 0.0843,
+        "ks_pvalue": 0.0,
+        "status": "OK"
+      },
+      {
+        "feature": "V2",
+        "psi": 0.025,
+        "ks_stat": 0.0424,
+        "ks_pvalue": 1.159941567043088e-218,
+        "status": "OK"
+      },
+      {
+        "feature": "V19",
+        "psi": 0.0216,
+        "ks_stat": 0.0467,
+        "ks_pvalue": 1.7637484606026578e-265,
+        "status": "OK"
+      },
+      {
+        "feature": "hour_of_day",
+        "psi": 0.0138,
+        "ks_stat": 0.0484,
+        "ks_pvalue": 3.445831318256293e-285,
+        "status": "OK"
+      },
+      {
+        "feature": "V12",
+        "psi": 0.0101,
+        "ks_stat": 0.0382,
+        "ks_pvalue": 3.5387352165828887e-178,
+        "status": "OK"
+      },
+      {
+        "feature": "V16",
+        "psi": 0.009,
+        "ks_stat": 0.0167,
+        "ks_pvalue": 2.345836333958812e-34,
+        "status": "OK"
+      },
+      {
+        "feature": "V13",
+        "psi": 0.005,
+        "ks_stat": 0.0182,
+        "ks_pvalue": 7.478592065282823e-41,
+        "status": "OK"
+      },
+      {
+        "feature": "Amount",
+        "psi": 0.0019,
+        "ks_stat": 0.0475,
+        "ks_pvalue": 8.505481945907641e-275,
+        "status": "OK"
+      }
+    ],
+    "n_alert": 8,
+    "n_warn": 7,
+    "score_psi": 0.0204,
+    "action": "INVESTIGATE",
+    "retrain_recommended": false,
+    "alerted_features": [
+      "V1",
+      "V3",
+      "V28",
+      "V25",
+      "V15",
+      "V5",
+      "V22",
+      "V11"
+    ]
+  },
+  "Injected: Amount x1.8": {
+    "n_rows": 72393,
+    "features": [
+      {
+        "feature": "Amount",
+        "psi": 0.1931,
+        "ks_stat": 0.1369,
+        "ks_pvalue": 0.0,
+        "status": "WARN"
+      },
+      {
+        "feature": "hour_of_day",
+        "psi": 0.0006,
+        "ks_stat": 0.0064,
+        "ks_pvalue": 0.005088033815996655,
+        "status": "OK"
+      },
+      {
+        "feature": "V7",
+        "psi": 0.0005,
+        "ks_stat": 0.0074,
+        "ks_pvalue": 0.0006911915778533643,
+        "status": "OK"
+      },
+      {
+        "feature": "V9",
+        "psi": 0.0005,
+        "ks_stat": 0.0079,
+        "ks_pvalue": 0.00023090045747958826,
+        "status": "OK"
+      },
+      {
+        "feature": "V21",
+        "psi": 0.0005,
+        "ks_stat": 0.0078,
+        "ks_pvalue": 0.00029093510572161574,
+        "status": "OK"
+      },
+      {
+        "feature": "V11",
+        "psi": 0.0004,
+        "ks_stat": 0.0075,
+        "ks_pvalue": 0.0006009654484088711,
+        "status": "OK"
+      },
+      {
+        "feature": "V14",
+        "psi": 0.0004,
+        "ks_stat": 0.0069,
+        "ks_pvalue": 0.0018768958850878942,
+        "status": "OK"
+      },
+      {
+        "feature": "V3",
+        "psi": 0.0003,
+        "ks_stat": 0.0085,
+        "ks_pvalue": 6.052714097699753e-05,
+        "status": "OK"
+      },
+      {
+        "feature": "V13",
+        "psi": 0.0003,
+        "ks_stat": 0.0067,
+        "ks_pvalue": 0.0028492522864877402,
+        "status": "OK"
+      },
+      {
+        "feature": "V17",
+        "psi": 0.0003,
+        "ks_stat": 0.0076,
+        "ks_pvalue": 0.00048530990439117844,
+        "status": "OK"
+      },
+      {
+        "feature": "V18",
+        "psi": 0.0003,
+        "ks_stat": 0.0072,
+        "ks_pvalue": 0.0011982826334898454,
+        "status": "OK"
+      },
+      {
+        "feature": "V19",
+        "psi": 0.0003,
+        "ks_stat": 0.0065,
+        "ks_pvalue": 0.004090917212353559,
+        "status": "OK"
+      },
+      {
+        "feature": "V22",
+        "psi": 0.0003,
+        "ks_stat": 0.0084,
+        "ks_pvalue": 6.893734041939681e-05,
+        "status": "OK"
+      },
+      {
+        "feature": "V23",
+        "psi": 0.0003,
+        "ks_stat": 0.0083,
+        "ks_pvalue": 9.693968547910642e-05,
+        "status": "OK"
+      },
+      {
+        "feature": "V1",
+        "psi": 0.0002,
+        "ks_stat": 0.006,
+        "ks_pvalue": 0.011456008780381855,
+        "status": "OK"
+      },
+      {
+        "feature": "V2",
+        "psi": 0.0002,
+        "ks_stat": 0.0066,
+        "ks_pvalue": 0.003817923720986647,
+        "status": "OK"
+      },
+      {
+        "feature": "V5",
+        "psi": 0.0002,
+        "ks_stat": 0.0071,
+        "ks_pvalue": 0.0014500911660859908,
+        "status": "OK"
+      },
+      {
+        "feature": "V6",
+        "psi": 0.0002,
+        "ks_stat": 0.0079,
+        "ks_pvalue": 0.00022521836714648597,
+        "status": "OK"
+      },
+      {
+        "feature": "V8",
+        "psi": 0.0002,
+        "ks_stat": 0.0076,
+        "ks_pvalue": 0.0004360054950794666,
+        "status": "OK"
+      },
+      {
+        "feature": "V10",
+        "psi": 0.0002,
+        "ks_stat": 0.0071,
+        "ks_pvalue": 0.0014096120251020573,
+        "status": "OK"
+      },
+      {
+        "feature": "V12",
+        "psi": 0.0002,
+        "ks_stat": 0.0076,
+        "ks_pvalue": 0.00044314774009780603,
+        "status": "OK"
+      },
+      {
+        "feature": "V16",
+        "psi": 0.0002,
+        "ks_stat": 0.0073,
+        "ks_pvalue": 0.0008470484566408201,
+        "status": "OK"
+      },
+      {
+        "feature": "V20",
+        "psi": 0.0002,
+        "ks_stat": 0.0068,
+        "ks_pvalue": 0.0024459537256448804,
+        "status": "OK"
+      },
+      {
+        "feature": "V24",
+        "psi": 0.0002,
+        "ks_stat": 0.0089,
+        "ks_pvalue": 2.231292138515429e-05,
+        "status": "OK"
+      },
+      {
+        "feature": "V27",
+        "psi": 0.0002,
+        "ks_stat": 0.0079,
+        "ks_pvalue": 0.00022664354615469922,
+        "status": "OK"
+      },
+      {
+        "feature": "V4",
+        "psi": 0.0001,
+        "ks_stat": 0.0063,
+        "ks_pvalue": 0.00654286149249228,
+        "status": "OK"
+      },
+      {
+        "feature": "V15",
+        "psi": 0.0001,
+        "ks_stat": 0.0062,
+        "ks_pvalue": 0.00788272566017097,
+        "status": "OK"
+      },
+      {
+        "feature": "V25",
+        "psi": 0.0001,
+        "ks_stat": 0.0085,
+        "ks_pvalue": 6.097711957062411e-05,
+        "status": "OK"
+      },
+      {
+        "feature": "V26",
+        "psi": 0.0001,
+        "ks_stat": 0.0078,
+        "ks_pvalue": 0.00031671373193293244,
+        "status": "OK"
+      },
+      {
+        "feature": "V28",
+        "psi": 0.0001,
+        "ks_stat": 0.0075,
+        "ks_pvalue": 0.0006308205347473836,
+        "status": "OK"
+      }
+    ],
+    "n_alert": 0,
+    "n_warn": 1,
+    "score_psi": 0.0008,
+    "action": "WATCH",
+    "retrain_recommended": false,
+    "alerted_features": []
+  },
+  "Injected: V4, V11, V14 +0.5 sd": {
+    "n_rows": 72393,
+    "features": [
+      {
+        "feature": "V14",
+        "psi": 0.4869,
+        "ks_stat": 0.3037,
+        "ks_pvalue": 0.0,
+        "status": "ALERT"
+      },
+      {
+        "feature": "V11",
+        "psi": 0.323,
+        "ks_stat": 0.1986,
+        "ks_pvalue": 0.0,
+        "status": "ALERT"
+      },
+      {
+        "feature": "V4",
+        "psi": 0.2954,
+        "ks_stat": 0.2083,
+        "ks_pvalue": 0.0,
+        "status": "ALERT"
+      },
+      {
+        "feature": "Amount",
+        "psi": 0.001,
+        "ks_stat": 0.0447,
+        "ks_pvalue": 7.391700963856687e-126,
+        "status": "OK"
+      },
+      {
+        "feature": "hour_of_day",
+        "psi": 0.0006,
+        "ks_stat": 0.0064,
+        "ks_pvalue": 0.005088033815996655,
+        "status": "OK"
+      },
+      {
+        "feature": "V7",
+        "psi": 0.0005,
+        "ks_stat": 0.0074,
+        "ks_pvalue": 0.0006911915778533643,
+        "status": "OK"
+      },
+      {
+        "feature": "V9",
+        "psi": 0.0005,
+        "ks_stat": 0.0079,
+        "ks_pvalue": 0.00023090045747958826,
+        "status": "OK"
+      },
+      {
+        "feature": "V21",
+        "psi": 0.0005,
+        "ks_stat": 0.0078,
+        "ks_pvalue": 0.00029093510572161574,
+        "status": "OK"
+      },
+      {
+        "feature": "V3",
+        "psi": 0.0003,
+        "ks_stat": 0.0085,
+        "ks_pvalue": 6.052714097699753e-05,
+        "status": "OK"
+      },
+      {
+        "feature": "V13",
+        "psi": 0.0003,
+        "ks_stat": 0.0067,
+        "ks_pvalue": 0.0028492522864877402,
+        "status": "OK"
+      },
+      {
+        "feature": "V17",
+        "psi": 0.0003,
+        "ks_stat": 0.0076,
+        "ks_pvalue": 0.00048530990439117844,
+        "status": "OK"
+      },
+      {
+        "feature": "V18",
+        "psi": 0.0003,
+        "ks_stat": 0.0072,
+        "ks_pvalue": 0.0011982826334898454,
+        "status": "OK"
+      },
+      {
+        "feature": "V19",
+        "psi": 0.0003,
+        "ks_stat": 0.0065,
+        "ks_pvalue": 0.004090917212353559,
+        "status": "OK"
+      },
+      {
+        "feature": "V22",
+        "psi": 0.0003,
+        "ks_stat": 0.0084,
+        "ks_pvalue": 6.893734041939681e-05,
+        "status": "OK"
+      },
+      {
+        "feature": "V23",
+        "psi": 0.0003,
+        "ks_stat": 0.0083,
+        "ks_pvalue": 9.693968547910642e-05,
+        "status": "OK"
+      },
+      {
+        "feature": "V1",
+        "psi": 0.0002,
+        "ks_stat": 0.006,
+        "ks_pvalue": 0.011456008780381855,
+        "status": "OK"
+      },
+      {
+        "feature": "V2",
+        "psi": 0.0002,
+        "ks_stat": 0.0066,
+        "ks_pvalue": 0.003817923720986647,
+        "status": "OK"
+      },
+      {
+        "feature": "V5",
+        "psi": 0.0002,
+        "ks_stat": 0.0071,
+        "ks_pvalue": 0.0014500911660859908,
+        "status": "OK"
+      },
+      {
+        "feature": "V6",
+        "psi": 0.0002,
+        "ks_stat": 0.0079,
+        "ks_pvalue": 0.00022521836714648597,
+        "status": "OK"
+      },
+      {
+        "feature": "V8",
+        "psi": 0.0002,
+        "ks_stat": 0.0076,
+        "ks_pvalue": 0.0004360054950794666,
+        "status": "OK"
+      },
+      {
+        "feature": "V10",
+        "psi": 0.0002,
+        "ks_stat": 0.0071,
+        "ks_pvalue": 0.0014096120251020573,
+        "status": "OK"
+      },
+      {
+        "feature": "V12",
+        "psi": 0.0002,
+        "ks_stat": 0.0076,
+        "ks_pvalue": 0.00044314774009780603,
+        "status": "OK"
+      },
+      {
+        "feature": "V16",
+        "psi": 0.0002,
+        "ks_stat": 0.0073,
+        "ks_pvalue": 0.0008470484566408201,
+        "status": "OK"
+      },
+      {
+        "feature": "V20",
+        "psi": 0.0002,
+        "ks_stat": 0.0068,
+        "ks_pvalue": 0.0024459537256448804,
+        "status": "OK"
+      },
+      {
+        "feature": "V24",
+        "psi": 0.0002,
+        "ks_stat": 0.0089,
+        "ks_pvalue": 2.231292138515429e-05,
+        "status": "OK"
+      },
+      {
+        "feature": "V27",
+        "psi": 0.0002,
+        "ks_stat": 0.0079,
+        "ks_pvalue": 0.00022664354615469922,
+        "status": "OK"
+      },
+      {
+        "feature": "V15",
+        "psi": 0.0001,
+        "ks_stat": 0.0062,
+        "ks_pvalue": 0.00788272566017097,
+        "status": "OK"
+      },
+      {
+        "feature": "V25",
+        "psi": 0.0001,
+        "ks_stat": 0.0085,
+        "ks_pvalue": 6.097711957062411e-05,
+        "status": "OK"
+      },
+      {
+        "feature": "V26",
+        "psi": 0.0001,
+        "ks_stat": 0.0078,
+        "ks_pvalue": 0.00031671373193293244,
+        "status": "OK"
+      },
+      {
+        "feature": "V28",
+        "psi": 0.0001,
+        "ks_stat": 0.0075,
+        "ks_pvalue": 0.0006308205347473836,
+        "status": "OK"
+      }
+    ],
+    "n_alert": 3,
+    "n_warn": 0,
+    "score_psi": 0.0082,
+    "action": "INVESTIGATE",
+    "retrain_recommended": false,
+    "alerted_features": [
+      "V14",
+      "V11",
+      "V4"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+2026-12-02 17:02:07,663 INFO train: Split sizes: {'train': 170888, 'val': 56957, 'test': 56962}  fraud: {'train': 360, 'val': 57, 'test': 75}
+2026-12-02 17:02:14,344 INFO train: Rule baseline uses V17 (low)
+<repo>/.venv/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+2026-12-02 17:02:55,764 INFO train: LGBM {'imbalance_strategy': 'none (1)', 'num_leaves': 15, 'best_iteration': 182, 'val_pr_auc': 0.7507266066775887, 'fit_seconds': 31.07}
+<repo>/.venv/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+2026-12-02 17:03:29,011 INFO train: LGBM {'imbalance_strategy': 'none (1)', 'num_leaves': 31, 'best_iteration': 110, 'val_pr_auc': 0.7521634740202097, 'fit_seconds': 33.25}
+<repo>/.venv/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+2026-12-02 17:04:34,286 INFO train: LGBM {'imbalance_strategy': 'moderate (10)', 'num_leaves': 15, 'best_iteration': 356, 'val_pr_auc': 0.7319928067554584, 'fit_seconds': 65.27}
+<repo>/.venv/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+2026-12-02 17:05:37,169 INFO train: LGBM {'imbalance_strategy': 'moderate (10)', 'num_leaves': 31, 'best_iteration': 157, 'val_pr_auc': 0.7381787168989619, 'fit_seconds': 62.88}
+<repo>/.venv/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+2026-12-02 17:05:50,568 INFO train: LGBM {'imbalance_strategy': 'sqrt ratio (22)', 'num_leaves': 15, 'best_iteration': 4, 'val_pr_auc': 0.6638416630903315, 'fit_seconds': 13.4}
+<repo>/.venv/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+2026-12-02 17:06:50,000 INFO train: LGBM {'imbalance_strategy': 'sqrt ratio (22)', 'num_leaves': 31, 'best_iteration': 243, 'val_pr_auc': 0.7856744751289244, 'fit_seconds': 59.43}
+<repo>/.venv/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+2026-12-02 17:06:57,218 INFO train: LGBM {'imbalance_strategy': 'full ratio (474)', 'num_leaves': 15, 'best_iteration': 1, 'val_pr_auc': 0.05589454154310922, 'fit_seconds': 7.22}
+<repo>/.venv/lib/python3.13/site-packages/lightgbm/sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+  eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+2026-12-02 17:08:44,728 INFO train: LGBM {'imbalance_strategy': 'full ratio (474)', 'num_leaves': 31, 'best_iteration': 618, 'val_pr_auc': 0.5379028113235025, 'fit_seconds': 107.51}
+2026-12-02 17:08:51,455 INFO train: Dummy (prior)          val AP=0.001  test AP=0.001 [0.001, 0.002]  test F1=0.000  savings=0.0%
+2026-12-02 17:09:00,959 INFO train: Rule: single-feature   val AP=0.480  test AP=0.475 [0.361, 0.580]  test F1=0.547  savings=43.6%
+2026-12-02 17:09:10,572 INFO train: Logistic Regression    val AP=0.762  test AP=0.740 [0.622, 0.845]  test F1=0.735  savings=58.1%
+2026-12-02 17:09:21,341 INFO train: LightGBM               val AP=0.786  test AP=0.790 [0.683, 0.856]  test F1=0.723  savings=61.6%
+2026-12-02 17:09:54,871 INFO train: Split ablation: {'random_split_test_pr_auc': 0.817606187927809, 'temporal_split_test_pr_auc': 0.7900996904310247}
+2026-12-02 17:09:58,102 INFO train: Artifacts written to <repo>/artifacts

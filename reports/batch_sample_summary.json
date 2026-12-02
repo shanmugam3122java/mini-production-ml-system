@@ -1,0 +1,54 @@
+{
+  "rows": 500,
+  "scored": 497,
+  "rejected": 3,
+  "flagged": 8,
+  "model_used": {
+    "primary_lightgbm": 497
+  },
+  "elapsed_s": 0.1,
+  "end_to_end_records_per_s": 4979.6,
+  "model_only_records_per_s": 48431.2,
+  "drift": {
+    "n_alert": 8,
+    "n_warn": 11,
+    "action": "INVESTIGATE",
+    "top_features": [
+      {
+        "feature": "hour_of_day",
+        "psi": 4.7046,
+        "ks_stat": 0.6285,
+        "ks_pvalue": 1.6527582725721113e-190,
+        "status": "INFO"
+      },
+      {
+        "feature": "V1",
+        "psi": 1.6333,
+        "ks_stat": 0.3645,
+        "ks_pvalue": 1.0662241487979848e-59,
+        "status": "ALERT"
+      },
+      {
+        "feature": "V3",
+        "psi": 1.1156,
+        "ks_stat": 0.4559,
+        "ks_pvalue": 1.0060385706028834e-94,
+        "status": "ALERT"
+      },
+      {
+        "feature": "V28",
+        "psi": 0.7634,
+        "ks_stat": 0.3119,
+        "ks_pvalue": 1.9230082099328174e-43,
+        "status": "ALERT"
+      },
+      {
+        "feature": "V25",
+        "psi": 0.3858,
+        "ks_stat": 0.2777,
+        "ks_pvalue": 2.2120873923857304e-34,
+        "status": "ALERT"
+      }
+    ]
+  }
+}
